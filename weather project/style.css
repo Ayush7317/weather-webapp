@@ -1,0 +1,82 @@
+*{
+    /* background-color:black; */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #020024;
+}
+.main{
+    width: 40vw;
+    height: auto;
+    margin: 15px;
+    padding: 15px;
+    bbackground: #22C1C3;
+background: linear-gradient(4deg, rgba(34, 193, 195, 1) 26%, rgba(253, 187, 45, 1) 100%);
+    /* align-items: center; */
+    ;
+    height: 80vh;
+    border-radius: 20px;
+}
+input{
+    text-align: center;
+}
+.card{
+    /* margin-top: 200px; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+}
+.search input{
+    border: 2px solid rgb(4, 4, 109);
+    height: 4vw;
+    width: 20vw;
+    border-radius: 25px;
+}
+.button button{
+    /* color: white; */
+    /* background-color: white; */
+    height: 4vw;
+    width: 4vw;
+    border-radius: 50%;
+    }
+    i{
+        object-fit: cover;
+    }
+
+    .weather{
+text-align: center;
+    margin-top: 25px;
+     color: #fff;
+    }
+.weather img{
+    height: 18vh;
+   
+    
+}
+.icon{
+    filter: brightness(0) saturate(100%) invert(100%) sepia(0%) saturate(7492%) hue-rotate(114deg) brightness(99%) contrast(104%);
+}
+.air-humid{
+display: flex;
+/* justify-content: space-between; */
+justify-content: center;
+margin: 20px;
+margin-top: 40px;
+padding: 15x;
+gap: 8vw;
+
+}
+.air img{
+    height: 50px;
+}
+.humid img{
+    height: 50px;
+}
